@@ -8,3 +8,7 @@ the list by clicking a button. The app also shows a loading component
 while fetching data from the API.
 ## Improvement
 An improvement to this frontend app would be to add data persistence using localStorage, sessionStorage, or by integrating an internal API.
+
+## Live Demo 
+Launch the in browser:
+https://lvl-react-app.netlify.app/
